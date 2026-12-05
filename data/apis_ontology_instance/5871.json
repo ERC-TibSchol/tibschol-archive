@@ -24,7 +24,7 @@
       "start_date_sort": null,
       "zotero_refs": "",
       "tei_refs": "exX202024-09-1811-03-222",
-      "support_notes": "",
+      "support_notes": "\"thang bla brang pa\" could also refer to a library in Bla brang (ID:8070) rather than to a person.",
       "confidence": "Positive",
       "start": null,
       "end": null
@@ -62,18 +62,27 @@
   "start_date_from": null,
   "start_date_sort": null,
   "tibetan_transliteration": "\u0f55\u0f62\u0f0b\u0f55\u0fb1\u0f72\u0f53\u0f0b\u0f46\u0f74\u0f0b\u0f4f\u0f72\u0f42",
-  "comments": "",
+  "comments": "Fol. 1b is blank, thereby the beginning of the work is missing.",
   "alternative_names_legacy": "",
-  "alternative_names": null,
+  "alternative_names": [
+    {
+      "label": "phar phyin chu tig (cover page)",
+      "language": "bo"
+    },
+    {
+      "label": "Tik chen lung don rnam gzigs (cover page)",
+      "language": "bo"
+    }
+  ],
   "external_links": "https://purl.bdrc.io/resource/MW3CN18514",
-  "review": false,
+  "review": true,
   "start": null,
   "name": "phar phyin chu tig",
   "set_num": null,
   "volume": null,
   "sb_text_number": "",
   "pp_kdsb": null,
-  "num_folios": "208",
+  "num_folios": "205",
   "signature_letter": null,
   "signature_number": null,
   "drepung_number": null,
@@ -82,5 +91,5 @@
   "tibschol_ref": "X_020",
   "availability": "available",
   "dimension": null,
-  "item_description": "Volume \"pa\".\r\nLemmata written in red ink with vowels in black.\r\nSome corrections in dbu can and dbu med.\r\nProofread."
+  "item_description": "Volume \"pa\".\r\nScript: dpe tshugs.\r\nLines per folio: 8.\r\nFolio numbers 141, 142, 143 and 144 occur on the same folio. The number on the last foio is 208, but there are only 205 folios.\r\nLemmata written in red ink with vowels in black.\r\nSome corrections in dbu can and dbu med.\r\nProofread (lan 1 zhus te dag go)."
 }

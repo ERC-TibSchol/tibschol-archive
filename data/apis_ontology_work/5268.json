@@ -3,10 +3,10 @@
   "relations": [
     {
       "id": 1031,
-      "label": "mngon pa kun las btus pa'i rgyan (5268) commentary on abhidharmasamuccaya (3755)",
+      "label": "chos mngon pa kun las btus pa'i rgyan (5268) commentary on abhidharmasamuccaya (3755)",
       "subj": {
         "url": "https://tibschol.acdh-ch-dev.oeaw.ac.at/apis/api/apis_ontology.work/5268/",
-        "label": "mngon pa kun las btus pa'i rgyan (5268)",
+        "label": "chos mngon pa kun las btus pa'i rgyan (5268)",
         "content_type_key": "apis_ontology.work",
         "content_type_name": "work"
       },
@@ -31,10 +31,10 @@
     },
     {
       "id": 1915,
-      "label": "mngon pa kun las btus pa'i rgyan (5268) composed at bo dong e (4352)",
+      "label": "chos mngon pa kun las btus pa'i rgyan (5268) composed at bo dong e (4352)",
       "subj": {
         "url": "https://tibschol.acdh-ch-dev.oeaw.ac.at/apis/api/apis_ontology.work/5268/",
-        "label": "mngon pa kun las btus pa'i rgyan (5268)",
+        "label": "chos mngon pa kun las btus pa'i rgyan (5268)",
         "content_type_key": "apis_ontology.work",
         "content_type_name": "work"
       },
@@ -59,16 +59,16 @@
     },
     {
       "id": 1642,
-      "label": "mngon pa kun las btus pa'i rgyan (5268) has as an instance mngon pa kun las btus pa'i rgyan (5267)",
+      "label": "chos mngon pa kun las btus pa'i rgyan (5268) has as an instance chos mngon pa kun las btus pa'i rgyan (5267)",
       "subj": {
         "url": "https://tibschol.acdh-ch-dev.oeaw.ac.at/apis/api/apis_ontology.work/5268/",
-        "label": "mngon pa kun las btus pa'i rgyan (5268)",
+        "label": "chos mngon pa kun las btus pa'i rgyan (5268)",
         "content_type_key": "apis_ontology.work",
         "content_type_name": "work"
       },
       "obj": {
         "url": "https://tibschol.acdh-ch-dev.oeaw.ac.at/apis/api/apis_ontology.instance/5267/",
-        "label": "mngon pa kun las btus pa'i rgyan (5267)",
+        "label": "chos mngon pa kun las btus pa'i rgyan (5267)",
         "content_type_key": "apis_ontology.instance",
         "content_type_name": "instance"
       },
@@ -87,7 +87,7 @@
     },
     {
       "id": 1916,
-      "label": "btsun pa 'khon ston (5865) author of mngon pa kun las btus pa'i rgyan (5268)",
+      "label": "btsun pa 'khon ston (5865) author of chos mngon pa kun las btus pa'i rgyan (5268)",
       "subj": {
         "url": "https://tibschol.acdh-ch-dev.oeaw.ac.at/apis/api/apis_ontology.person/5865/",
         "label": "btsun pa 'khon ston (5865)",
@@ -96,7 +96,7 @@
       },
       "obj": {
         "url": "https://tibschol.acdh-ch-dev.oeaw.ac.at/apis/api/apis_ontology.work/5268/",
-        "label": "mngon pa kun las btus pa'i rgyan (5268)",
+        "label": "chos mngon pa kun las btus pa'i rgyan (5268)",
         "content_type_key": "apis_ontology.work",
         "content_type_name": "work"
       },
@@ -117,19 +117,23 @@
   "start_date_to": "1354-12-31",
   "start_date_from": "1294-01-01",
   "start_date_sort": "1324-07-02",
-  "tibetan_transliteration": "\u0f58\u0f44\u0f7c\u0f53\u0f0b\u0f54\u0f0b\u0f40\u0f74\u0f53\u0f0b\u0f63\u0f66\u0f0b\u0f56\u0f4f\u0f74\u0f66\u0f0b\u0f54\u0f60\u0f72\u0f0b\u0f62\u0f92\u0fb1\u0f53",
-  "comments": "Date of composition: shing pho rta'i lo = 1294 or 1354.\r\nThe work has sections that are literally identical to 'Jad pa gzhon nu byang chub (ID:3863)'s Chos mngon pa kun las btus pa'i TIk+ka shes bya thams cad gsal bar byed pa'i sgron me (ID:4750).",
+  "tibetan_transliteration": "\u0f46\u0f7c\u0f66\u0f0b\u0f58\u0f44\u0f7c\u0f53\u0f0b\u0f54\u0f0b\u0f40\u0f74\u0f53\u0f0b\u0f63\u0f66\u0f0b\u0f56\u0f4f\u0f74\u0f66\u0f0b\u0f54\u0f60\u0f72\u0f0b\u0f62\u0f92\u0fb1\u0f53",
+  "comments": "Date of composition: shing pho rta'i lo = 1294 or 1354.\r\nThe work has sections that are literally identical to 'Jad pa gzhon nu byang chub (ID:3863)'s Chos mngon pa kun las btus pa'i TIk+ka shes bya thams cad gsal bar byed pa'i sgron me (ID:4750).\r\n\r\nOver 250 references to the views of other scholars, such as \"tho\" (ID:3921), \"skyabs\" (ID:3864), \"mchims\" (ID:4261), \"rog\" (ID:4242), \"jo btsun\" (ID:3809), \"'ban\" (ID:4243), \"'bre\" (ID:3807), \"lo\" (ID:3786), etc.",
   "alternative_names_legacy": "chos mngon pa'i dka' 'grel zhig",
   "alternative_names": [
     {
       "label": "chos mngon pa'i dka' 'grel zhig",
+      "language": "bo"
+    },
+    {
+      "label": "chos mngon pa kun la btus pa'i rgyan",
       "language": "bo"
     }
   ],
   "external_links": "",
   "review": true,
   "start": "after 1294 before 1354",
-  "name": "mngon pa kun las btus pa'i rgyan",
+  "name": "chos mngon pa kun las btus pa'i rgyan",
   "sde_dge_ref": null,
   "original_language": "Tibetan",
   "isExtant": true,

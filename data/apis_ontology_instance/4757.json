@@ -34,27 +34,31 @@
   "start_date_from": null,
   "start_date_sort": null,
   "tibetan_transliteration": "\u0f46\u0f7c\u0f66\u0f0b\u0f58\u0f44\u0f7c\u0f53\u0f0b\u0f54\u0f0b\u0f40\u0f74\u0f53\u0f0b\u0f63\u0f66\u0f0b\u0f56\u0f4f\u0f74\u0f66\u0f0b\u0f54\u0f60\u0f72\u0f0b\u0f51\u0f7a\u0f0b\u0f41\u0f7c\u0f0b\u0f53\u0f0b\u0f49\u0f72\u0f51\u0f0b\u0f60\u0f56\u0fb1\u0f74\u0f44\u0f0b\u0f56",
-  "comments": "",
+  "comments": "The last line of fol. 274 is cut off in the reproduction.",
   "alternative_names_legacy": "a b+hi d+har+mma sa muts+tsa ya tat+wa saM b+ha ba\r\nmngon pa kun las btus pa'i de kho na nyid 'byung ba (catalogue)",
   "alternative_names": [
     {
-      "label": "a b+hi d+har+mma sa muts+tsa ya tat+wa saM b+ha ba",
+      "label": "a b+hi d+har+m+ma sa muts+tsa ya tat+wa saM b+ha ba",
+      "language": "sk"
+    },
+    {
+      "label": "mngon pa kun las btus pa'i de kho na nyid 'byung ba (colophon, catalogue)",
       "language": "bo"
     },
     {
-      "label": "mngon pa kun las btus pa'i de kho na nyid 'byung ba (catalogue)",
+      "label": "mngon pa chos kun la btus pa'i de kho nyid 'byung ba (incipit)",
       "language": "bo"
     }
   ],
   "external_links": "https://purl.bdrc.io/resource/MW1PD89084_7586F7",
-  "review": false,
+  "review": true,
   "start": null,
   "name": "chos mngon pa kun las btus pa'i de kho na nyid 'byung ba",
   "set_num": "Set 2",
   "volume": "43",
   "sb_text_number": "1",
   "pp_kdsb": "11-555",
-  "num_folios": "274",
+  "num_folios": "273",
   "signature_letter": "dza",
   "signature_number": "47",
   "drepung_number": "16117",
@@ -63,5 +67,5 @@
   "tibschol_ref": "2_043_01",
   "availability": "available",
   "dimension": "34 x 8",
-  "item_description": ""
+  "item_description": "Script: 'bru tsha.\r\nLines per folio: 7.\r\nNumber on the last folio: 274. Number 171 is missing, but there does not seem to be a lacuna in the text."
 }

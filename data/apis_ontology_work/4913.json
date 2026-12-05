@@ -2,6 +2,34 @@
   "url": "https://tibschol.acdh-ch-dev.oeaw.ac.at/apis/api/apis_ontology.work/4913/",
   "relations": [
     {
+      "id": 8375,
+      "label": "shes rab kyi pha rol tu phyin pa stong phrag brgya pa rgyan gyi me tog (4913) has as an instance shes rab kyi pha rol tu phyin pa stong phrag brgya pa rgyan gyi me tog (8649)",
+      "subj": {
+        "url": "https://tibschol.acdh-ch-dev.oeaw.ac.at/apis/api/apis_ontology.work/4913/",
+        "label": "shes rab kyi pha rol tu phyin pa stong phrag brgya pa rgyan gyi me tog (4913)",
+        "content_type_key": "apis_ontology.work",
+        "content_type_name": "work"
+      },
+      "obj": {
+        "url": "https://tibschol.acdh-ch-dev.oeaw.ac.at/apis/api/apis_ontology.instance/8649/",
+        "label": "shes rab kyi pha rol tu phyin pa stong phrag brgya pa rgyan gyi me tog (8649)",
+        "content_type_key": "apis_ontology.instance",
+        "content_type_name": "instance"
+      },
+      "end_date_to": null,
+      "end_date_from": null,
+      "end_date_sort": null,
+      "start_date_to": null,
+      "start_date_from": null,
+      "start_date_sort": null,
+      "zotero_refs": "",
+      "tei_refs": "",
+      "support_notes": "",
+      "confidence": "Positive",
+      "start": null,
+      "end": null
+    },
+    {
       "id": 5038,
       "label": "shes rab kyi pha rol tu phyin pa stong phrag brgya pa rgyan gyi me tog (4913) commentary on \u015batas\u0101hasrik\u0101 (7043)",
       "subj": {
@@ -78,9 +106,9 @@
       "start_date_to": null,
       "start_date_from": null,
       "start_date_sort": null,
-      "zotero_refs": null,
-      "tei_refs": null,
-      "support_notes": null,
+      "zotero_refs": "",
+      "tei_refs": "",
+      "support_notes": "Colophon (ID:4912): mang du thos pa'i dge slong bcom ldan ral gris sbyar ba rdzogs so ||",
       "confidence": "Positive",
       "start": null,
       "end": null
@@ -90,7 +118,7 @@
   "start_date_from": "1237-01-01",
   "start_date_sort": "1271-07-02",
   "tibetan_transliteration": "\u0f64\u0f7a\u0f66\u0f0b\u0f62\u0f56\u0f0b\u0f40\u0fb1\u0f72\u0f0b\u0f55\u0f0b\u0f62\u0f7c\u0f63\u0f0b\u0f4f\u0f74\u0f0b\u0f55\u0fb1\u0f72\u0f53\u0f0b\u0f54\u0f0b\u0f66\u0f9f\u0f7c\u0f44\u0f0b\u0f55\u0fb2\u0f42\u0f0b\u0f56\u0f62\u0f92\u0fb1\u0f0b\u0f54\u0f0b\u0f62\u0f92\u0fb1\u0f53\u0f0b\u0f42\u0fb1\u0f72\u0f0b\u0f58\u0f7a\u0f0b\u0f4f\u0f7c\u0f42",
-  "comments": "",
+  "comments": "On (ID:4912), fol. 14b2, reference to a \"Tibetan scholar\" identified as \"Gro lung pa\" (ID:3806) in a gloss.",
   "alternative_names_legacy": "stong phrag brgya pa pha rol tu phyin pa rgyan gyi me tog\r\nshes rab kyi pha rol tu phyin pa'i bsdus don\r\nsha ta sa ha sri ka pradz+nyA pA ra mi ta a laM ka ra puSh+pe\r\nrgyal ba'i yuM stong phrag brgya pa laswo pa'i rgyan gyi me tog",
   "alternative_names": [
     {

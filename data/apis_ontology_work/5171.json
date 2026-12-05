@@ -31,7 +31,7 @@
     },
     {
       "id": 7241,
-      "label": "mngon rtogs rgyan gyi 'grel bshad shes rab mchog gi rgyan (5171) has as an instance shes rab kyi pha rol tu phyin pa\u02bci man ngag gi bstan bcos mngon par rtogs pa\u02bci rgyan gyi \u02bcgrel bshad shes rab mchog gi rgyan (8115)",
+      "label": "mngon rtogs rgyan gyi 'grel bshad shes rab mchog gi rgyan (5171) has as an instance shes rab kyi pha rol tu phyin pa'i man ngag gi bstan bcos mngon par rtogs pa'i rgyan gyi 'grel bshad shes rab mchog gi rgyan (8115)",
       "subj": {
         "url": "https://tibschol.acdh-ch-dev.oeaw.ac.at/apis/api/apis_ontology.work/5171/",
         "label": "mngon rtogs rgyan gyi 'grel bshad shes rab mchog gi rgyan (5171)",
@@ -40,7 +40,7 @@
       },
       "obj": {
         "url": "https://tibschol.acdh-ch-dev.oeaw.ac.at/apis/api/apis_ontology.instance/8115/",
-        "label": "shes rab kyi pha rol tu phyin pa\u02bci man ngag gi bstan bcos mngon par rtogs pa\u02bci rgyan gyi \u02bcgrel bshad shes rab mchog gi rgyan (8115)",
+        "label": "shes rab kyi pha rol tu phyin pa'i man ngag gi bstan bcos mngon par rtogs pa'i rgyan gyi 'grel bshad shes rab mchog gi rgyan (8115)",
         "content_type_key": "apis_ontology.instance",
         "content_type_name": "instance"
       },
@@ -78,9 +78,9 @@
       "start_date_to": null,
       "start_date_from": null,
       "start_date_sort": null,
-      "zotero_refs": null,
-      "tei_refs": null,
-      "support_notes": null,
+      "zotero_refs": "",
+      "tei_refs": "ex070032026-12-0403-31-13",
+      "support_notes": "",
       "confidence": "Positive",
       "start": null,
       "end": null
@@ -118,9 +118,14 @@
   "start_date_from": "1122-01-01",
   "start_date_sort": "1201-07-02",
   "tibetan_transliteration": "\u0f58\u0f44\u0f7c\u0f53\u0f0b\u0f62\u0f9f\u0f7c\u0f42\u0f66\u0f0b\u0f62\u0f92\u0fb1\u0f53\u0f0b\u0f42\u0fb1\u0f72\u0f0b\u0f60\u0f42\u0fb2\u0f7a\u0f63\u0f0b\u0f56\u0f64\u0f51\u0f0b\u0f64\u0f7a\u0f66\u0f0b\u0f62\u0f56\u0f0b\u0f58\u0f46\u0f7c\u0f42\u0f0b\u0f42\u0f72\u0f0b\u0f62\u0f92\u0fb1\u0f53",
-  "comments": "",
+  "comments": "Over 160 references to the views of other scholars identified in glosses in (ID:5170) such as \"lo tsha ba\" (ID:3786), Khyung rin chen grags (ID:3809), 'Bre shes rab 'bar (ID:3807), Ar (ID:3818),etc.",
   "alternative_names_legacy": "",
-  "alternative_names": null,
+  "alternative_names": [
+    {
+      "label": "shes rab kyi pha rol tu phyin pa'i man ngag gi bstan bcos mngon par rtogs pa'i rgyan gyi 'grel bshad shes rab mchog gyi rgyan",
+      "language": "bo"
+    }
+  ],
   "external_links": "",
   "review": true,
   "start": "after 1122 before 1280",

@@ -34,11 +34,24 @@
   "start_date_from": null,
   "start_date_sort": null,
   "tibetan_transliteration": "\u0f58\u0f51\u0f7c\u0f0b\u0f66\u0fa1\u0f7a\u0f0b\u0f62\u0f92\u0fb1\u0f53\u0f0b\u0f42\u0fb1\u0f72\u0f0b\u0f62\u0fa3\u0f58\u0f0b\u0f54\u0f62\u0f0b\u0f56\u0f64\u0f51\u0f0b\u0f54\u0f0b\u0f62\u0f92\u0fb1\u0f53\u0f0b\u0f42\u0fb1\u0f72\u0f0b\u0f58\u0f7a\u0f0b\u0f4f\u0f7c\u0f42",
-  "comments": "Same manuscript in [99J5ZTDZ], vol. 1, and [KUYBGM7V].\r\nNo signature letter is visible, but was probably \"la.\" The signature suggests it was part of the 'Bras spungs gNas bcu lha khang collection, but no item with signature number \"386\" is mentioned in [8H6M69W4].",
+  "comments": "Same manuscript in [99J5ZTDZ], vol. 1, and [KUYBGM7V].\r\nNo signature letter is visible, but was probably \"la.\" The number could read 286 or 386.\r\nPart of the 'Bras spungs gNas bcu lha khang collection according to [6TNNKSQ3]: 47, but no item with signature number \"286\" or \"386\" is mentioned in [8H6M69W4].",
   "alternative_names_legacy": "",
-  "alternative_names": [],
+  "alternative_names": [
+    {
+      "label": "theg pa chen po mdo sde rgyan rnam par bshad pa'i me tog (cover page)",
+      "language": "bo"
+    },
+    {
+      "label": "theg pa chen po mdo sde rgyan gyi pin tartha (colophon)",
+      "language": "bo"
+    },
+    {
+      "label": "ma hA ya na su tra a laM ka ra bi do sha? pu Sh+pa (incipit)",
+      "language": "sk"
+    }
+  ],
   "external_links": "https://purl.bdrc.io/resource/MW1PD153536_FCFB27\r\nhttps://purl.bdrc.io/resource/MW1CZ1041_1D49CC",
-  "review": false,
+  "review": true,
   "start": null,
   "name": "mdo sde rgyan gyi rnam par bshad pa rgyan gyi me tog",
   "set_num": "Set 3",
@@ -54,5 +67,5 @@
   "tibschol_ref": "3_061_14",
   "availability": "available",
   "dimension": null,
-  "item_description": ""
+  "item_description": "Script: dpe tshugs.\r\nLines per folio: 5.\r\nLemmata in color, are not legible on the reproduction.\r\nTwo sets of folio numbers, from 1 to 26, and from 169 to 194.\r\nWork name not very legible in incipit and colophon."
 }
