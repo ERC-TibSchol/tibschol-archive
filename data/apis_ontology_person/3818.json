@@ -711,7 +711,7 @@
       "start_date_from": null,
       "start_date_sort": null,
       "zotero_refs": "",
-      "tei_refs": "ex030102026-04-1512-19-04\r\nex030012026-11-1203-17-50\r\nex0302026-04-1512-30-58\r\nex030022026-06-0805-38-13\r\nex032_01_033_012025-12-0116-00-07",
+      "tei_refs": "ex030102026-04-1512-19-04\r\nex030102026-12-1009-22-33\r\n\r\nex030012026-11-1203-17-50\r\n\r\nex0302026-04-1512-30-58\r\nex030022026-06-0805-38-13\r\nex032_01_033_012025-12-0116-00-07",
       "support_notes": "",
       "confidence": "Positive",
       "start": null,
@@ -860,6 +860,35 @@
       "subject_of_teaching_vocab": [
         8
       ]
+    },
+    {
+      "id": 8381,
+      "label": "bya 'dul 'dzin brtson 'grus 'bar (3818) quotes without name rngog blo ldan shes rab (3786)",
+      "subj": {
+        "url": "https://tibschol.acdh-ch-dev.oeaw.ac.at/apis/api/apis_ontology.person/3818/",
+        "label": "bya 'dul 'dzin brtson 'grus 'bar (3818)",
+        "content_type_key": "apis_ontology.person",
+        "content_type_name": "person"
+      },
+      "obj": {
+        "url": "https://tibschol.acdh-ch-dev.oeaw.ac.at/apis/api/apis_ontology.person/3786/",
+        "label": "rngog blo ldan shes rab (3786)",
+        "content_type_key": "apis_ontology.person",
+        "content_type_name": "person"
+      },
+      "end_date_to": null,
+      "end_date_from": null,
+      "end_date_sort": null,
+      "start_date_to": null,
+      "start_date_from": null,
+      "start_date_sort": null,
+      "zotero_refs": "",
+      "tei_refs": "ex030012026-12-0901-44-23",
+      "support_notes": "",
+      "confidence": "Positive",
+      "start": null,
+      "end": null,
+      "subject_of_teaching_vocab": []
     },
     {
       "id": 3821,
